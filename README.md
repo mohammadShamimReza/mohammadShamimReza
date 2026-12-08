@@ -1,14 +1,14 @@
  <div align="center">
 
-# Thanks for Visiting My Profile!
+# Thanks for Visiting My Github Profile!
 
 ### Mohammad Shamim Reza
 
-**Full-Stack Software Engineer | React Native Developer**
+**Full-Stack Software Engineer**
 
-Building web applications, mobile experiences, and purposeful digital products.
+I love to do engineering in software. Which actually impact on the world.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-shamim.fitraat.com-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://shamim.fitraat.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-shamim.fitraat.com-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://shamim.fitraatfocus.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-shamim-reza/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammadShamimReza)
 
@@ -28,13 +28,12 @@ Building web applications, mobile experiences, and purposeful digital products.
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
 ![TanStack Table](https://img.shields.io/badge/TanStack_Table-FF4154?style=for-the-badge&logo=reacttable&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=zustand&logoColor=white)
+![Zustand](https://img.shields.io/badge/Redux-443E38?style=for-the-badge&logo=redux&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
@@ -56,19 +55,17 @@ Building web applications, mobile experiences, and purposeful digital products.
 
 ## Featured Product — Fitraat Focus
 
-## ✦ Featured Product — Fitraat Focus
-
 <div align="center">
 
 ### Fitraat Focus
 
 **Do deep focus. Build your empire.**
 
-A purpose-driven deep work system designed to help people reclaim their attention and do meaningful work.
+A purpose-driven ritual based productivity app designed to help people reclaim their focus and do meaningful work.
 
-[![Official Website](https://img.shields.io/badge/Official_Website-Visit-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://fitraatfocus.com)
+[![Official Website](https://img.shields.io/badge/Official_Website-Visit-F50538?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fitraatfocus.com)
 [![Web Application](https://img.shields.io/badge/Web_Application-Launch-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://app.fitraatfocus.com)
-[![Android App](https://img.shields.io/badge/Android_App-Get_App-3DDC84?style=for-the-badge&logo=googleplay&logoColor=black)](https://play.google.com/store/apps/details?id=com.fitraatfocus)
+[![Android App](https://img.shields.io/badge/Android_App-Get_App-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.fitraatfocus)
 
 </div>
 
@@ -81,9 +78,8 @@ A purpose-driven deep work system designed to help people reclaim their attentio
     width="100%"
   />
 </div>
-### About the Product
 
-**Fitraat Focus** is a purpose-driven, ritual-based productivity system I founded and built to help people reclaim their attention, overcome digital distractions, and transition into meaningful deep work.
+**Fitraat Focus** is a purpose-driven, world first ritual-based productivity system I founded and built to help people reclaim their attention, overcome digital distractions, and transition into meaningful deep work.
 
 Unlike conventional Pomodoro timers or task managers, Fitraat Focus combines a purpose system with a structured five-step focus session.
 
@@ -99,20 +95,7 @@ Unlike conventional Pomodoro timers or task managers, Fitraat Focus combines a p
 
 `Prepare` → `Activate` → `Focus` → `Close` → `Reflect`
 
-A repeatable session designed to help turn intentional work into a daily habit.
+A repeatable system designed to help turn intentional work into a daily habit.
 
-<div align="center">
 
-### Explore the Fitraat Focus Ecosystem
-
-[![Product Website](https://img.shields.io/badge/🌐_Product_Website-Explore-FFFFFF?style=for-the-badge)](https://fitraatfocus.com)
-<div align="center">
-
----
-
-### Building with purpose. Engineering with intention.
-
-*Thanks for stopping by!*
-
-</div>
 
