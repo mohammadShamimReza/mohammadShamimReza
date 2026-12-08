@@ -1,76 +1,117 @@
-<div align="center">
+ <div align="center">
 
 # Thanks for Visiting My Profile!
 
 ### Mohammad Shamim Reza
-**Full-Stack Software Engineer**
+
+**Full-Stack Software Engineer | React Native Developer**
+
+Building web applications, mobile experiences, and purposeful digital products.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-shamim.fitraat.com-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://shamim.fitraat.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-shamim-reza/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammadShamimReza)
 
 </div>
 
 ---
 
 ## Technical Expertise
-<p align="left">
-<a href="https://react.dev/" title="React"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"/></a>
-<a href="https://nextjs.org/" title="Next.js"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js"/></a>
-<a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/></a>
-<a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS"/></a>
-<a href="https://ui.shadcn.com/" title="Shadcn UI"><img src="https://cdn.simpleicons.org/shadcnui/000000" width="40" height="40" alt="Shadcn UI"/></a>
-<a href="https://tanstack.com/query" title="TanStack Query"><img src="https://cdn.simpleicons.org/reactquery/FF4154" width="40" height="40" alt="TanStack Query"/></a>
-<a href="https://tanstack.com/table" title="TanStack Table"><img src="https://cdn.simpleicons.org/tanstack/FF4154" width="40" height="40" alt="TanStack Table"/></a>
-<a href="https://zustand-demo.pmnd.rs/" title="Zustand"><img src="https://cdn.simpleicons.org/zustand/443E38" width="40" height="40" alt="Zustand"/></a>
-<a href="https://zod.dev/" title="Zod"><img src="https://cdn.simpleicons.org/zod/3E67B1" width="40" height="40" alt="Zod"/></a>
-<a href="https://html.spec.whatwg.org/" title="HTML5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/></a>
-<a href="https://www.w3.org/Style/CSS/" title="CSS3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/></a>
-<a href="https://nodejs.org/" title="Node.js"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js"/></a>
-<a href="https://expressjs.com/" title="Express.js"><img src="https://cdn.simpleicons.org/express/000000" width="40" height="40" alt="Express.js"/></a>
-<a href="https://firebase.google.com/" title="Firebase"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="40" height="40" alt="Firebase"/></a>
-<a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL"/></a>
-<a href="https://firebase.google.com/docs/firestore" title="Firebase Firestore"><img src="https://cdn.simpleicons.org/firebase/FFCA28" width="40" height="40" alt="Firestore"/></a>
-<a href="https://www.prisma.io/" title="Prisma"><img src="https://cdn.simpleicons.org/prisma/2D3748" width="40" height="40" alt="Prisma"/></a>
-<a href="https://git-scm.com/" title="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"/></a>
-<a href="https://github.com/" title="GitHub"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/></a>
-<a href="https://www.docker.com/" title="Docker"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/></a>
-<a href="https://www.postman.com/" title="Postman"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="40" height="40" alt="Postman"/></a>
-<a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://cdn.simpleicons.org/githubactions/2088FF" width="40" height="40" alt="GitHub Actions"/></a>
-<a href="https://reactnative.dev/" title="React Native"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React Native"/></a>
-<a href="https://expo.dev/" title="Expo"><img src="https://cdn.simpleicons.org/expo/000020" width="40" height="40" alt="Expo"/></a>
-<a href="https://developer.android.com/" title="Android"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="40" height="40" alt="Android"/></a>
-<a href="https://developer.apple.com/" title="Apple"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" width="40" height="40" alt="Apple"/></a>
-<a href="https://www.revenuecat.com/" title="RevenueCat"><img src="https://cdn.simpleicons.org/revenuecat/FF5A5F" width="40" height="40" alt="RevenueCat"/></a>
-<a href="https://stripe.com/" title="Stripe"><img src="https://cdn.simpleicons.org/stripe/635BFF" width="40" height="40" alt="Stripe"/></a>
-<a href="https://www.paddle.com/" title="Paddle"><img src="https://cdn.simpleicons.org/paddle/F4A261" width="40" height="40" alt="Paddle"/></a>
-<a href="https://play.google.com/console/" title="Google Play"><img src="https://cdn.simpleicons.org/googleplay/414141" width="40" height="40" alt="Google Play"/></a>
-<a href="https://vercel.com/" title="Vercel"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="40" height="40" alt="Vercel"/></a>
-<a href="https://firebase.google.com/" title="Firebase"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="40" height="40" alt="Firebase"/></a>
-<a href="https://www.nginx.com/" title="Nginx"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="40" height="40" alt="Nginx"/></a>
-</p>
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![TanStack Table](https://img.shields.io/badge/TanStack_Table-FF4154?style=for-the-badge&logo=reacttable&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=zustand&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Apple](https://img.shields.io/badge/Apple-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![RevenueCat](https://img.shields.io/badge/RevenueCat-FF5A5F?style=for-the-badge&logo=revenuecat&logoColor=white)
+![Paddle](https://img.shields.io/badge/Paddle-171717?style=for-the-badge&logo=paddle&logoColor=white)
+![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)
 
 ---
 
+## Featured Product — Fitraat Focus
 
 ## ✦ Featured Product — Fitraat Focus
 
-### Fitraat Focus — Focus With Purpose.
+<div align="center">
 
-> What if productivity wasn't about doing more, but about being intentional with what matters?
+### Fitraat Focus
+
+**Do deep focus. Build your empire.**
+
+A purpose-driven deep work system designed to help people reclaim their attention and do meaningful work.
+
+[![Official Website](https://img.shields.io/badge/Official_Website-Visit-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://fitraatfocus.com)
+[![Web Application](https://img.shields.io/badge/Web_Application-Launch-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://app.fitraatfocus.com)
+[![Android App](https://img.shields.io/badge/Android_App-Get_App-3DDC84?style=for-the-badge&logo=googleplay&logoColor=black)](https://play.google.com/store/apps/details?id=com.fitraatfocus)
+
+</div>
+
+### Product Preview
+
+<div align="center">
+
+<img src="/fitraat-focus-preview.png" alt="Fitraat Focus — Deep Work System" width="100%" />
+
+</div>
+
+### About the Product
 
 **Fitraat Focus** is a purpose-driven, ritual-based productivity system I founded and built to help people reclaim their attention, overcome digital distractions, and transition into meaningful deep work.
 
-Rather than being just another timer or task manager, it brings together five pillars of intentional focus: **Time, Space, Energy, Resources, and Intention.**
+Unlike conventional Pomodoro timers or task managers, Fitraat Focus combines a purpose system with a structured five-step focus session.
 
-From guided activation rituals and distraction blocking to structured focus sessions and progress tracking, Fitraat Focus turns the idea of intentional productivity into a practical daily experience.
+### Five Pillars of Intentional Focus
 
-**Designed with purpose. Built from the ground up. Made for meaningful work.**
+- **Time** — Protect your time for meaningful work.
+- **Space** — Create an environment that supports concentration.
+- **Energy** — Prepare yourself for sustained focus.
+- **Resources** — Organize what you need to get the work done.
+- **Intention** — Connect your work with a meaningful purpose.
 
-### 🚀 Explore the Ecosystem
+### The 5-Step Focus Session
 
-| Experience | Explore |
-|:---|:---|
-| Product Website | [fitraatfocus.com](https://fitraatfocus.com) |
-| Web Application | [app.fitraatfocus.com](https://app.fitraatfocus.com) |
-| Android App | [Google Play](https://play.google.com/store/apps/details?id=com.fitraatfocus) |
-| iOS Application | [Iphone](https://fitraatfocus.com/#iphone) |
-| Purpose Platform | [purpose.fitraatfocus.com](https://purpose.fitraatfocus.com) |
+`Prepare` → `Activate` → `Focus` → `Close` → `Reflect`
+
+A repeatable session designed to help turn intentional work into a daily habit.
+
+<div align="center">
+
+### Explore the Fitraat Focus Ecosystem
+
+[![Product Website](https://img.shields.io/badge/🌐_Product_Website-Explore-FFFFFF?style=for-the-badge)](https://fitraatfocus.com)
+<div align="center">
+
+---
+
+### Building with purpose. Engineering with intention.
+
+*Thanks for stopping by!*
+
+</div>
 
