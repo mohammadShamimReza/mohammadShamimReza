@@ -75,11 +75,12 @@ A purpose-driven deep work system designed to help people reclaim their attentio
 ### Product Preview
 
 <div align="center">
-
-<img src="/fitraat-focus-preview.png" alt="Fitraat Focus — Deep Work System" width="100%" />
-
+  <img
+    src="https://fitraatfocus.com/fitraat-focus-preview.png"
+    alt="Fitraat Focus — Do Deep Focus. Build Your Empire."
+    width="100%"
+  />
 </div>
-
 ### About the Product
 
 **Fitraat Focus** is a purpose-driven, ritual-based productivity system I founded and built to help people reclaim their attention, overcome digital distractions, and transition into meaningful deep work.
